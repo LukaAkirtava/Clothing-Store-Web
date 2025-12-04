@@ -1,0 +1,78 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Grey Shirt",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "gender": "men",
+      "quantity": 5,
+      "price": 19.99,
+      "photo": "/photos/grey-shirt.png"
+    },
+    {
+      "id": "2",
+      "name": "Slim Fit Jeans",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "gender": "men",
+      "quantity": 0,
+      "price": 39.99,
+      "photo": "/photos/slim-fit-jeans.png"
+    },
+    {
+      "id": "3",
+      "name": "Floral Summer Dress",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "gender": "women",
+      "quantity": 12,
+      "price": 49.99,
+      "photo": "/photos/summer-dress.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Kids Hoodie",
+      "sizes": [
+        "4T",
+        "5T",
+        "6T"
+      ],
+      "gender": "kids",
+      "quantity": 30,
+      "price": 24.99,
+      "photo": "/photos/kids-hoodie.png"
+    },
+    {
+      "id": "5",
+      "name": "Black Leather Jacket",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "gender": "women",
+      "quantity": 8,
+      "price": 89.99,
+      "photo": "/photos/leather-jacket.png"
+    }
+  ],
+  "cart": [
+    {
+      "id": "9b92",
+      "productId": "4",
+      "quantity": 1
+    }
+  ]
+}
